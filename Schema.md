@@ -37,7 +37,6 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed, unique |
 | `esrb` | string | not null |
-| `genre` | string | not null, array |
 | `developer` | string | not null |
 | `publisher` | string | not null |
 | `release_date` | datetime | not null |
@@ -45,6 +44,24 @@
 
 * index on `title, unique: true`
 * array for `genre, array: true`
+
+## `games_genres`
+| __column name__  | __data type__  | __details__  |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `game_id` | integer | not null, indexed, foreign key |
+| `genre_id` | integer | not null, indexed, foreign key |
+
+* index on `game_id`
+* index on `genre_id`
+
+## `genres`
+| __column name__  | __data type__  | __details__  |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `name` | string | not null, indexed, unique |
+
+* index on `name, unique: true`
 
 ## `cart_items`
 | __column name__  | __data type__  | __details__  |
@@ -57,7 +74,7 @@
 * `game_id` references `games`
 * index on `user_id`
 
-## `user_library`
+## `user_libraries`
 | __column name__  | __data type__  | __details__  |
 |---|---|---|
 | `id` | integer | not null, primary key |
