@@ -57,7 +57,7 @@
 * `game_id` references `games`
 * index on `user_id`
 
-## `library`
+## `user_library`
 | __column name__  | __data type__  | __details__  |
 |---|---|---|
 | `id` | integer | not null, primary key |
