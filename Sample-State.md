@@ -1,0 +1,105 @@
+```javascript
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "danny123",
+        email: "danny@gmail.com",
+        review_ids: [1, 2],
+        game_ids: [1, 2],
+        cart_items: [1, 2],
+      },
+      2: {
+        id: 2,
+        username: "tusky",
+        email: "tusky@yahoo.com",
+        review_ids: [3],
+        game_ids: [2],
+        cart_items: [1, 2],
+      }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        recommended: true,
+        body: "amazing game",
+        author_id: 1,
+        game_id: 1
+      },
+      2: {
+        id: 2,
+        recommended: false,
+        body: "terrible game",
+        author_id: 1,
+        game_id: 2
+      },
+      3: {
+        id: 3,
+        recommended: false,
+        body: "game is meh",
+        author_id: 2,
+        game_id: 2
+      }
+    },
+    games: {
+      1: {
+        id: 1,
+        title: 'Escape From Tarkov',
+        description: "Rpg looter shooter",
+        esrb: "M",
+        developer: "BattleStateGames",
+        publisher: "BattleStateGames",
+        release_date: "07-27-17",
+        genre_ids: [1, 2]
+      },
+      2: {
+        id: 2,
+        title: 'League Of Legends',
+        description: "worse doata",
+        esrb: "T",
+        developer: "RiotGames",
+        publisher: "RiotGames",
+        release_date: "10-27-09",
+        genre_ids: [3]
+      }
+    },
+    genre: {
+      1: {
+        id: 1,
+        name: 'action',
+      },
+      2: {
+        id: 2,
+        name: 'fps',
+      },
+      3: {
+        id: 3,
+        name: 'moba',
+      }
+    },
+    // WORK IN PROGRESS //
+    cart_items: {
+      1: {
+        id: 1,
+        game_id: ,
+      },
+      2: {
+        id: 2,
+        name: 'fps',
+      },
+      3: {
+        id: 3,
+        name: 'moba',
+      }
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
