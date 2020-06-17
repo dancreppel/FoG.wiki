@@ -8,7 +8,7 @@
         email: "danny@gmail.com",
         review_ids: [1, 2],
         game_ids: [1, 2],
-        cart_items: [1, 2],
+        cart_id: 1
       },
       2: {
         id: 2,
@@ -16,7 +16,7 @@
         email: "tusky@yahoo.com",
         review_ids: [3],
         game_ids: [2],
-        cart_items: [1, 2],
+        cart_id: 2
       }
     },
     reviews: {
@@ -79,18 +79,14 @@
       }
     },
     // WORK IN PROGRESS //
-    cart_items: {
+    cart: {
       1: {
         id: 1,
-        game_id: ,
+        game_ids: [1]
       },
       2: {
         id: 2,
-        name: 'fps',
-      },
-      3: {
-        id: 3,
-        name: 'moba',
+        game_ids: [2]
       }
     },
   },
