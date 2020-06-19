@@ -8,7 +8,9 @@
         email: "danny@gmail.com",
         review_ids: [1, 2],
         game_ids: [1, 2],
-        cart_id: 1
+        cart_id: 1,
+        wishlist_id: 1,
+        library_id: 1
       },
       2: {
         id: 2,
@@ -16,7 +18,9 @@
         email: "tusky@yahoo.com",
         review_ids: [3],
         game_ids: [2],
-        cart_id: 2
+        cart_id: 2,
+        wishlist_id: 1,
+        library_id: 1
       }
     },
     reviews: {
@@ -82,7 +86,27 @@
     cart: {
       1: {
         id: 1,
-        game_ids: [1]
+        game_ids: [5, 6]
+      },
+      2: {
+        id: 2,
+        game_ids: [11, 9]
+      }
+    },
+    wishlist: {
+      1: {
+        id: 1,
+        game_ids: [3, 4]
+      },
+      2: {
+        id: 2,
+        game_ids: [4, 5]
+      }
+    },
+    library: {
+      1: {
+        id: 1,
+        game_ids: [1, 2]
       },
       2: {
         id: 2,
