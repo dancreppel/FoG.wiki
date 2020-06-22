@@ -82,7 +82,6 @@
         name: 'moba',
       }
     },
-    // WORK IN PROGRESS //
     cart: {
       1: {
         id: 1,
