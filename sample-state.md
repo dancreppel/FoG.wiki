@@ -72,14 +72,17 @@
       1: {
         id: 1,
         name: 'action',
+        game_ids: [1]
       },
       2: {
         id: 2,
         name: 'fps',
+        game_ids: [1]
       },
       3: {
         id: 3,
         name: 'moba',
+        game_ids: [2]
       }
     },
     cart: {
