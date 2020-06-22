@@ -53,7 +53,8 @@
         developer: "BattleStateGames",
         publisher: "BattleStateGames",
         release_date: "07-27-17",
-        genre_ids: [1, 2]
+        genre_ids: [1, 2],
+        review_ids: [1]
       },
       2: {
         id: 2,
@@ -63,7 +64,8 @@
         developer: "RiotGames",
         publisher: "RiotGames",
         release_date: "10-27-09",
-        genre_ids: [3]
+        genre_ids: [3],
+        review_ids: [2, 3]
       }
     },
     genre: {
