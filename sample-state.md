@@ -5,7 +5,6 @@
       1: {
         id: 1,
         username: "danny123",
-        email: "danny@gmail.com",
         review_ids: [1, 2],
         cart_id: 1,
         wishlist_id: 1,
@@ -14,7 +13,6 @@
       2: {
         id: 2,
         username: "tusky",
-        email: "tusky@yahoo.com",
         review_ids: [3],
         cart_id: 2,
         wishlist_id: 1,
