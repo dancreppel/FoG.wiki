@@ -13,9 +13,11 @@ FoG, a Steam clone, is an online store for browsing, reviewing, and purchasing d
 ### 4. Game Info (06/26/2020, 2 days)
   * Users can read details and reviews on specific games.
   * Users can view pictures and videos in the game's gallery 
-### 5. Cart, Library, and Wish-list (06/28/2020, 2 days)
-  * Users can view their cart, library, and wish-list when logged in.
-  * Users can edit items in their cart and wish-list.
+### 5. User (06/28/2020, 2 days)
+  * Requires user login.
+  * Users can view their cart, library, wishlist, and reviews.
+  * Users can create reviews for games that are owned (in the library).
+  * Users can edit items in their cart, wishlist, and reviews.
 ### 6. Search Games (06/30/2020, 2 days)
   * Users can filter games by name with a search bar.
   * Users can filter games by genre with a drop-down menu.
