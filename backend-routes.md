@@ -7,6 +7,10 @@
   * `GET /api/users/:id` - returns a user's information
   * `POST /api/users` - sign up
 
+### `session`
+  * `POST /api/session` - log in
+  * `DELETE /api/session` - log out
+
 ### `cart`
   * `GET /api/users/:id/cart` - returns a user's cart items
   * `POST /api/users/:id/cart` - add game to user's cart
