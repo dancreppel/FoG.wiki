@@ -1,3 +1,3 @@
 Welcome to the FoG wiki!
 
-[project_link_goes_here]
+[FansOfGaming](www.FoG.com)
