@@ -5,7 +5,6 @@
       1: {
         id: 1,
         username: "danny123",
-        reviewIds: [1, 2],
         cartId: 1,
         wishlistId: 1,
         libraryId: 1
@@ -13,7 +12,6 @@
       2: {
         id: 2,
         username: "tusky",
-        reviewIds: [3],
         cartId: 2,
         wishlistId: 1,
         libraryId: 1
@@ -50,9 +48,7 @@
         esrb: "M",
         developer: "BattleStateGames",
         publisher: "BattleStateGames",
-        releaseDate: "07-27-17",
-        genreIds: [1, 2],
-        reviewIds: [1]
+        releaseDate: "07-27-17"
       },
       2: {
         id: 2,
@@ -61,56 +57,55 @@
         esrb: "T",
         developer: "RiotGames",
         publisher: "RiotGames",
-        releaseDate: "10-27-09",
-        genreIds: [1, 3],
-        reviewIds: [2, 3]
+        releaseDate: "10-27-09"
       }
+    },
+    gamesGenres: {
+      1: {
+        id: 1,
+        genreId: 1,
+        gameId: 1
+      },
+      2: {
+        id: 2,
+        genreId: 2,
+        gameId: 1
+      }, 
     },
     genre: {
       1: {
         id: 1,
-        name: 'action',
-        gameIds: [1, 2]
+        name: 'action'
       },
       2: {
         id: 2,
-        name: 'fps',
-        gameIds: [1]
+        name: 'fps'
       },
       3: {
         id: 3,
-        name: 'moba',
-        gameIds: [2]
+        name: 'moba'
       }
     },
-    cart: {
+    cartItems: {
       1: {
         id: 1,
-        gameIds: [5, 6]
+        gameId: 5
       },
       2: {
         id: 2,
-        gameIds: [11, 9]
+        gameId: 11
       }
     },
-    wishlist: {
+    libraryGames: {
       1: {
         id: 1,
-        gameIds: [3, 4]
+        gameId: 1,
+        owned: true,
       },
       2: {
         id: 2,
-        gameIds: [4, 5]
-      }
-    },
-    library: {
-      1: {
-        id: 1,
-        gameIds: [1, 2]
-      },
-      2: {
-        id: 2,
-        gameIds: [2]
+        gameId: 2,
+        owned: false
       }
     },
   },
