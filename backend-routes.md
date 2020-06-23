@@ -4,7 +4,7 @@
 ## API Endpoints
 
 ### `users`
-  * `GET /api/users` - returns user information
+  * `GET /api/users/:id` - returns a user's information
   * `POST /api/users` - sign up
 
 ### `cart`
@@ -29,3 +29,5 @@
 
 ### `genres`
   * `GET /api/genres` - returns information on all genres
+### `games`
+  * `GET /api/games` - returns information on all games
