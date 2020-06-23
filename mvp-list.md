@@ -2,7 +2,7 @@
 FoG, a Steam clone, is an online store for browsing, reviewing, and purchasing digital copies of video games. 
 
 ### 1. Hosting on Heroku (06/22/2020, 0.5 days)
-### 2. User creation/authentication (06/22/2020, 1.5 days)
+### 2. User creation/authentication (06/22/2020, 2 days)
   * Users can sign up, log in, and log out.
   * Users can use a demo login to test the site.
   * Users cannot use certain features without logging in (adding items to a cart, wish-list, library)
