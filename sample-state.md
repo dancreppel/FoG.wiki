@@ -120,6 +120,7 @@
   errors: {
     session: ["Username already taken", "Password length too short"],
     reviews: ["Body must not be empty"],
+    game: ["Game not found"]
   },
   session: { currentUserId: 25 }
 }
