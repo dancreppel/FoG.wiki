@@ -5,18 +5,18 @@
       1: {
         id: 1,
         username: "danny123",
-        review_ids: [1, 2],
-        cart_id: 1,
-        wishlist_id: 1,
-        library_id: 1
+        reviewIds: [1, 2],
+        cartId: 1,
+        wishlistId: 1,
+        libraryId: 1
       },
       2: {
         id: 2,
         username: "tusky",
-        review_ids: [3],
-        cart_id: 2,
-        wishlist_id: 1,
-        library_id: 1
+        reviewIds: [3],
+        cartId: 2,
+        wishlistId: 1,
+        libraryId: 1
       }
     },
     reviews: {
@@ -24,22 +24,22 @@
         id: 1,
         recommended: true,
         body: "amazing game",
-        author_id: 1,
-        game_id: 1
+        authorId: 1,
+        gameId: 1
       },
       2: {
         id: 2,
         recommended: false,
         body: "terrible game",
-        author_id: 1,
-        game_id: 2
+        authorId: 1,
+        gameId: 2
       },
       3: {
         id: 3,
         recommended: false,
         body: "game is meh",
-        author_id: 2,
-        game_id: 2
+        authorId: 2,
+        gameId: 2
       }
     },
     games: {
@@ -50,9 +50,9 @@
         esrb: "M",
         developer: "BattleStateGames",
         publisher: "BattleStateGames",
-        release_date: "07-27-17",
-        genre_ids: [1, 2],
-        review_ids: [1]
+        releaseDate: "07-27-17",
+        genreIds: [1, 2],
+        reviewIds: [1]
       },
       2: {
         id: 2,
@@ -61,56 +61,56 @@
         esrb: "T",
         developer: "RiotGames",
         publisher: "RiotGames",
-        release_date: "10-27-09",
-        genre_ids: [3],
-        review_ids: [2, 3]
+        releaseDate: "10-27-09",
+        genreIds: [1, 3],
+        reviewIds: [2, 3]
       }
     },
     genre: {
       1: {
         id: 1,
         name: 'action',
-        game_ids: [1]
+        gameIds: [1, 2]
       },
       2: {
         id: 2,
         name: 'fps',
-        game_ids: [1]
+        gameIds: [1]
       },
       3: {
         id: 3,
         name: 'moba',
-        game_ids: [2]
+        gameIds: [2]
       }
     },
     cart: {
       1: {
         id: 1,
-        game_ids: [5, 6]
+        gameIds: [5, 6]
       },
       2: {
         id: 2,
-        game_ids: [11, 9]
+        gameIds: [11, 9]
       }
     },
     wishlist: {
       1: {
         id: 1,
-        game_ids: [3, 4]
+        gameIds: [3, 4]
       },
       2: {
         id: 2,
-        game_ids: [4, 5]
+        gameIds: [4, 5]
       }
     },
     library: {
       1: {
         id: 1,
-        game_ids: [1, 2]
+        gameIds: [1, 2]
       },
       2: {
         id: 2,
-        game_ids: [2]
+        gameIds: [2]
       }
     },
   },
@@ -118,8 +118,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    session: ["Username already taken", "Password length too short"],
+    reviews: ["Body must not be empty"],
   },
   session: { currentUserId: 25 }
 }
