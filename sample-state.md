@@ -117,5 +117,5 @@
     reviews: ["Body must not be empty"],
     game: ["Game not found"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUser: { id: 25, username: 'danny123' } }
 }
