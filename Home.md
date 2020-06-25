@@ -1,6 +1,6 @@
 Welcome to the FoG wiki!
 # Fans of Gaming Design Documents
-[FansOfGaming](www.FoG.com)
+[FansOfGaming](https://fans-of-gaming.herokuapp.com/)
 * [MVP List](https://github.com/dancreppel/FoG/wiki/mvp-list)
 * [Schema](https://github.com/dancreppel/FoG/wiki/schema)
 * [Sample State](https://github.com/dancreppel/FoG/wiki/sample-state)
