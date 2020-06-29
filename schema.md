@@ -37,7 +37,7 @@
 | `description` | text | not null |
 | `developer` | string | not null |
 | `publisher` | string | not null |
-| `release_date` | datetime | not null |
+| `release_date` | date | not null |
 
 
 * index on `title, unique: true`
