@@ -35,7 +35,6 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed, unique |
 | `description` | text | not null |
-| `esrb` | string | not null |
 | `developer` | string | not null |
 | `publisher` | string | not null |
 | `release_date` | datetime | not null |
