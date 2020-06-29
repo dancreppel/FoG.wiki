@@ -38,6 +38,7 @@
 | `developer` | string | not null |
 | `publisher` | string | not null |
 | `release_date` | date | not null |
+| `price` | float | not null |
 
 
 * index on `title, unique: true`
