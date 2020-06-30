@@ -48,6 +48,7 @@
         esrb: "M",
         developer: "BattleStateGames",
         publisher: "BattleStateGames",
+        price: 44.99,
         releaseDate: "07-27-17"
       },
       2: {
@@ -57,6 +58,7 @@
         esrb: "T",
         developer: "RiotGames",
         publisher: "RiotGames",
+        price: 0.00,
         releaseDate: "10-27-09"
       }
     },
