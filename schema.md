@@ -26,8 +26,7 @@
 * `author_id` references `users` 
 
 * `game_id` references `games`
-* index on `author_id`
-* default for `recommended, default: false`
+* index on `author_id && game_id, unique: true`
 
 ## `games`
 | __column name__  | __data type__  | __details__  |
