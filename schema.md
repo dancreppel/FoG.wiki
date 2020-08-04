@@ -19,7 +19,7 @@
 | `author_id` | integer | not null, indexed, foreign key |
 | `game_id` | integer | not null, foreign key |
 | `recommended` | boolean | not null |
-| `body` | string | not null |
+| `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
